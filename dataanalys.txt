@@ -1,0 +1,28 @@
+1. Kör main.py två gånger, Blir de första tio värderna likadana?
+Nej, de första värderna blir inte likadana, eftersom np.random.uniform() genererar nya slumpmässiga tal varje gång programmet körs. Därför förändras datamängden vid varje körning.
+
+2. Ändra antalet genererade värden från 100 till 20. Vad ska len(Data) visa? Kontrollera!
+len(data) sia visa 20 eftersom funktionen nu genererar 20 slumpmässiga värden istället av för 100. Funktionen len() räknar hur många värden som finns i datamängden.
+
+3. Ändra intervallet till 50-60. Kontrollera att de genererade värderna ligger inom intervallet.
+Alla genererade värden ska ligga mellan 50 och 60. Det beror på att np.random.uniform(50, 60, 20) begränsasr de slumpmässiga värderna till det angivna intervallet.
+
+4. Återställ därefter till 100 värden mellan 0 och 100
+Koden återställs till np.random.uniform(0,100,100) vilket innebär att programmet återigen genererar 100 slumpmässiga värden mellan 0 och 100.   
+
+Kör programmet och kontrollera att histogrammet öppnas.
+5. Ja histrogrammet öppnas när jag kör main.py. Programmet skickar datamängden från main.py till funktionen show_histogram() i diagram.py, som sedan skapar och visar diagrammet.
+
+Ändra bins från 10 till 5 och sedan 20. Vad ändras i bilden? Har själva datamängden ändrats?
+6. När jag ändrade från 5 till 20 bins blev staplarna smalare eftersom datamängden delades upp i fler och mindre intervall. Själva datamängden förändrades inte, utan bara hur värdena presenterades i histrogrammet
+
+Generera 1 000 värden i stället för 100. Hur förändras histogrammets utseende?
+7. När jag ökade antalet värden från 100 till 1000 blev staplarna generellt högre. Det beror på att fler slumpmässiga värden fördelas över histogrammets intervall. Ju fler värden som genereras, desto fler värden  kan hamna i varje stapel.
+
+8.  Ändra intervallet från 0–100 till 0–10. Vad händer med x-axeln?
+När jag ändrade intervallet från 0-100 till 0-10 förändrades x axelns skala- värderna samlas nu inom ett mindre område, vilket gör att histogrammet får ett annat utseende. Antalet värden är fortfarande 1000, men de är fördelade mellan 0 och 10 istället för 0 och 100
+
+9. Återställ till 100 värden mellan 0 och 100 samt 10 stapelintervall.
+KLAR!
+
+10.

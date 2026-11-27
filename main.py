@@ -2,6 +2,7 @@ from data import create_data
 from diagram import show_histogram
 from statistics import analyze_prices
 from data import generate_gaming_hours
+from statistics import analyze_gaming_hours
 
 data_list = create_data()
 print ("Hur många värden finns det i resultatet", len(data_list))
@@ -20,3 +21,9 @@ print("Medianpris:", median_price)
 gaming_hours = generate_gaming_hours()
 
 print("Speltimmar för 100 personer:", gaming_hours)
+
+average, middle, most_common = analyze_gaming_hours(gaming_hours)
+
+print("Medelvärde speltimmar:", average)
+print("Median speltimmar:", middle)
+print("Typvärde speltimmar:", most_common)

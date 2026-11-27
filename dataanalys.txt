@@ -30,3 +30,6 @@ Varför skickas data till visa_histogram(data) i stället för att skapa en ny d
 
 10. Vad är skillnaden mellan att returnera data och att skriva ut data med print()
 Att returnera data med return innebär att funktionen skickar tillbaka ett värde som kan sparas i en variabel och användas vidare i programmet. print() visar däremot bara information på skärmen. Skillnaden är alltså att return gör det möjligt att arbeta vidare med datan, medan print() främst används för att visa information.
+
+
+Jag har gjort alla checklistor och allt e bra!

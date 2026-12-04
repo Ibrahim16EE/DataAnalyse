@@ -6,3 +6,7 @@ def create_data():
 def generate_gaming_hours():
     gaming_hours = np.random.randint(0,25,100)
     return gaming_hours
+
+
+def add_extreme_players(game_hours):
+    game_hours = np.append(game_hours, [60, 65, 70, 75, 80])

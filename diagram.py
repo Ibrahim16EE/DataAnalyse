@@ -7,3 +7,10 @@ def show_histogram(data):
     plt.ylabel("Antal")
     plt.show()
 
+
+def show_gaming_hours_histogram(gaming_hours):
+    plt.hist(gaming_hours, bins=10)
+    plt.title("Fördelning av speltimmar per vecka")
+    plt.xlabel("Timmar per vecka")
+    plt.ylabel("Antal personer")
+    plt.show()

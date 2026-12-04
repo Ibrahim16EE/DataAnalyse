@@ -9,4 +9,5 @@ def generate_gaming_hours():
 
 
 def add_extreme_players(game_hours):
-    game_hours = np.append(game_hours, [60, 65, 70, 75, 80])
+    game_hours = np.append(game_hours, [67, 80, 96, 100, 70])
+    return game_hours

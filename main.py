@@ -1,10 +1,6 @@
-from data import create_data
-from diagram import show_histogram
-from statistics import analyze_prices
-from data import generate_gaming_hours
-from statistics import analyze_gaming_hours
-from diagram import show_gaming_hours_histogram
 from data import create_data, generate_gaming_hours, add_extreme_players
+from diagram import show_histogram, show_gaming_hours_histogram
+from statistics import analyze_prices, analyze_gaming_hours 
 data_list = create_data()
 print ("Hur många värden finns det i resultatet", len(data_list))
 print("Första 10 värdena i resultatet:", data_list[:10])
@@ -33,5 +29,12 @@ print("Typvärde speltimmar:", most_common)
 show_gaming_hours_histogram(gaming_hours)
 
 
-extreme_hours = generate_extreme_hours()
-gaming_hours_with_extremes = np.concatenate((gaming_hours, extreme_hours))
+gaming_hours_with_extremes = add_extreme_players(gaming_hours)
+
+average, middle, most_common = analyze_gaming_hours(gaming_hours_with_extremes)
+
+print("--- Efter att extrema spelare har lagts till ---")
+print("Antal personer:", len(gaming_hours_with_extremes))
+print("Medelvärde speltimmar:", average)
+print("Median speltimmar:", middle)
+print("Typvärde speltimmar:", most_common)

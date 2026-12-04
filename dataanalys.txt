@@ -33,3 +33,17 @@ Att returnera data med return innebär att funktionen skickar tillbaka ett värd
 
 
 Jag har gjort alla checklistor och allt e bra!
+
+
+
+11. Vad blev mean, median och mode före respektive efter att du lade till de extrema värdena?
+Enligt mig medelvärdet förändrades mest när de fem spelarna lades till. Det ökade med ungefär 3 timmar eftersom de nya spelarana had mycket fler speltimmar än genomsnittet. Medianen förändrades inte de stannades på 10 fortfarande, man kan också säga samma med typvärden.
+
+Vilket av de tre måtten förändrades mest? Varför?
+12. Jag tycker att medelvärdet är ett bra mått eftersom det visar hur många timmar personerna spelar i genomsnitt. Man får en bild av den totala speltiden för gruppen, även om några personer spelar mycket mer än andra.
+
+13. Kan du beskriva en ”typisk spelare” med bara ett medelvärde? Motivera med ditt histogram.
+Nej, inte helt. Medelvärdet visar ungefär hur många timmar personerna spelar i genomsnitt, men det berättar inte hur speltiden är fördelad mellan personerna. I histrogrammet kan ma nse att vissa spelar väldigt lite medan andra spelar mycket mer. Därför räcker inte bara medelvärdet för att beksriva en typisk spelare.
+
+14.  Vad händer med typvärdet om många olika speltider förekommer lika ofta?
+Då kan det finnas flera typvärden eftersom flera speltider förekommer lika många gånger. Om alla förekommer lika ofta finns det inget värde som är vanligare än de andra.

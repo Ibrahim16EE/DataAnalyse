@@ -14,3 +14,5 @@ def analyze_gaming_hours(hours):
     most_common = Counter(hours).most_common(1)[0][0]
 
     return average, middle, most_common
+
+

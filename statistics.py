@@ -16,3 +16,14 @@ def analyze_gaming_hours(hours):
     return average, middle, most_common
 
 
+def analyze_waiting_times(waiting_times):
+    average = np.mean(waiting_times)
+    middle = np.median(waiting_times)
+    standard_deviation = np.std(waiting_times)
+
+    return average, middle, standard_deviation
+
+
+def analyze_percentiles(times):
+    percentiles = np.percentile(times, [10, 25, 50, 75, 90])
+    return percentiles

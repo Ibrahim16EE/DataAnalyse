@@ -54,6 +54,11 @@ print("Medelvärde väntetider (Kö 1):", average)
 print("Median väntetider (Kö 1):", middle)
 print("Standardavvikelse väntetider (Kö 1):", standard_deviation)
 
+average_2, middle_2, standard_deviation_2 = analyze_waiting_times(waiting_times_2)
+
+print("Medelvärde väntetider (Kö 2):", average_2)
+print("Median väntetider (Kö 2):", middle_2)
+print("Standardavvikelse väntetider (Kö 2):", standard_deviation_2)
 
 speedrun_times = generate_speedrun_times()
 percentiles = analyze_percentiles(speedrun_times)

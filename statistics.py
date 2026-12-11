@@ -27,3 +27,11 @@ def analyze_waiting_times(waiting_times):
 def analyze_percentiles(times):
     percentiles = np.percentile(times, [10, 25, 50, 75, 90])
     return percentiles
+
+
+def analyze_comparison_data(data):
+    average = np.mean(data)
+    middle = np.median(data)
+    standard_deviation = np.std(data)
+
+    return average, middle, standard_deviation

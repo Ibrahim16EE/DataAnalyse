@@ -21,7 +21,33 @@ def generate_waiting_times(mean, std, amount):
     return waiting_times
 
 
-def generate_running_times():
-    running_times = np.random.normal(300,45,1000)
-    running_times = np.clip(running_times, 0, None)
-    return running_times
+def generate_speedrun_times():
+    speedrun_times = np.random.normal(120,20,1000)
+    speedrun_times = np.clip(speedrun_times, 0, None)
+    return speedrun_times
+
+
+
+def generate_pizza_data():
+    pizza_slices = np.random.randint(0, 9, 100)
+    test_scores = np.random.randint(0, 101, 100)
+    return pizza_slices, test_scores
+
+
+
+def generate_pizza_data_with_relationship():
+    pizza_slices = np.random.randint(0, 9, 100)
+
+    noise = np.random.normal(0, 10, 100)
+
+    test_scores = 50 + pizza_slices * 5 + noise
+    test_scores = np.clip(test_scores, 0, 100)
+
+    return pizza_slices, test_scores
+
+
+def generate_comparison_data():
+    dataset_1 = np.array([4, 4, 4, 4, 5, 5, 5, 6, 6, 7,])
+    dataset_2 = np.array([1, 1, 1, 1, 5, 5, 9, 9, 9, 9,])
+
+    return dataset_1, dataset_2

@@ -47,3 +47,32 @@ Nej, inte helt. Medelvärdet visar ungefär hur många timmar personerna spelar 
 
 14.  Vad händer med typvärdet om många olika speltider förekommer lika ofta?
 Då kan det finnas flera typvärden eftersom flera speltider förekommer lika många gånger. Om alla förekommer lika ofta finns det inget värde som är vanligare än de andra.
+
+
+15. Vilken attraktion hade störst standardavvikelse? Hur syns det i histogrammet?
+Attraktion 2 hade störst standardavvikelse eftersom den hade större spridning på väntetiderna. Det syns i histogrammet genom att tiderna är mer utspridda jämfort med attraktion 1.
+
+16. Varför kan två attraktioner med nästan samma medelvärde upplevas olika?
+Även om två attrakioner har nästan samma medelvärde kan väntetiderna variera olika mycket. På en attraktion kan väntetiden vara ganska jämn, medan den på på en annan kan variera mycket. Därför kan besökarna uppleva köerna på olika sätt.
+
+17. Vilken tid måste en spelare ungefär klara för att tillhöra de snabbaste 10 procenten? Vilken percentil använde du?
+En spelare behöver klara ungefär 94,3 sekunder eller snabbare för att tillhöra de snabbaste 10 procenten. Jag använde den 10ende percentilen eftersom den visar gränsen för de 10 procent snabbaste tiderna.
+
+18.Ändra spridningen i dina speedrun-tider. Vad händer med avståndet mellan 10:e och 90:e percentilen?
+När jag ökade standardavvikelsen från 20 till 40 blev avståndet mellan den 10:e och 90:e percentilen större. Först var avståndet unegfär 51,1 sekunder, men efter ändringen blev det 104,9 sekunder. Det visar att tiderna varierar mer när standardavvikelsen ökar. 
+
+19. Hur skiljer sig diagrammet med oberoende data från diagrammet med ett konstruerat samband?
+I det första diagrammet ligger punkterna mer slumpmässigt och det finns inget tydligt samband mellan pizzabitar och provpoäng. I det andra diagrammet ser man en uppåtgående trend, eftersom fler pizzabitar ger högre provpoang i genomsnitt.
+
+20. Vad händer om du ökar den slumpmässiga variationen?
+Om jag ökar variationen sprids punkterna ut mer i diagrammet. Då blir det svårare att se sambandet eftersom slumpen påverkar provpoängen mer.
+
+21.Visar diagrammet att pizza orsakar bättre provresultat? Varför eller varför inte?
+Nej, det betyder inte att pizza faktiskt gör att man får bättre provresultat. Sambandet är något jag själv har skapat i koden. I verkligheten påverkas provresultat av många andra saker, till exempel hur mycket man tex pluggat.
+
+22. Skulle det vara rimligt att använda dina konstruerade data för att förutsäga riktiga elevers provresultat? Motivera.
+Nej inte särskilt rimligt. Datan är påhittad och bygger på ett samband som jag själv har bestämt. Riktiga elevers resultat påverkas av många olika faktorer, så man behöver undersöka riktig data för att kunna göra mer pålitlga förutsägelser.
+
+
+
+fördjupnings uppgift svar= Både  datamängderna har samma medelvärde och median, men olika standardavvikelse. Det beror på att värderna i den andra datamängden är mer utspridda. Därför räcker det inte med ett enda statiskt mått för att förstå en datamängd.Alttså man behöver också titta å hur värderna är fördelade.

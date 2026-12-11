@@ -23,3 +23,13 @@ def show_waiting_times_histogram(data, title):
     plt.xlabel("Väntetid (minuter)")
     plt.ylabel("Antal personer")
     plt.show()
+
+
+
+
+def show_scatter_plot(x, y, title):
+    plt.scatter(x, y)
+    plt.title(title)
+    plt.xlabel("Antal pizzabitar")
+    plt.ylabel("Provpoang")
+    plt.show()
